@@ -721,7 +721,7 @@ def generar_noticia(ed, s, eds):
     fuente = ""
     if s["link"]:
         fuente = """<div class="source-box">
-<span>Este es un resumen. La nota completa es de <strong>{fuente}</strong>.</span>
+<span>Los datos proceden de la nota de <strong>{fuente}</strong>.</span>
 <a href="{link}" target="_blank" rel="noopener nofollow">Leer en {fuente} ↗</a>
 </div>""".format(fuente=esc(s["source"]), link=esc(s["link"]))
     video = ""
@@ -767,10 +767,12 @@ def generar_noticia(ed, s, eds):
             '<span>%s</span>' % esc(str(t)) for t in etiquetas[:8]) + "</div>"
     sobre_nota = """<div class="sobre-nota">
 <strong>Sobre esta nota</strong>
-<p>Texto producido por Olfatecho Noticias con revisión editorial. Se contrastó
-con la fuente original enlazada arriba. Si encuentras un error, escríbenos a
-<a href="mailto:%s">%s</a>.</p>
-</div>""" % (EMAIL, EMAIL)
+<p>Redactado con apoyo de inteligencia artificial a partir de la fuente
+enlazada y revisado por Eduardo Milla antes de publicarse. Puedes leer
+<a href="%smetodologia.html">cómo trabajamos</a> y nuestra
+<a href="%spolitica-editorial.html">política editorial</a>. Si encuentras un
+error, escríbenos a <a href="mailto:%s">%s</a>.</p>
+</div>""" % (root, root, EMAIL, EMAIL)
 
     canonical = "%s/noticia/%s.html" % (BASE_URL, s["slug"])
     share = """<div class="share">
