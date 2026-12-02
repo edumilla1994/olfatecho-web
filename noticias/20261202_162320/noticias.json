@@ -1,0 +1,68 @@
+{
+ "fecha": "2026-12-02T16:23:20",
+ "edicion": "Primera edición",
+ "edicion_num": 1,
+ "noticias": [
+  {
+   "title": "IA peruana busca anticipar el dengue",
+   "source": "La República",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRE9oekc4M0R5OEdiUnR0OUx3WDkyMmI1RENWNEMzV2tPd0p5Wk16Z1VXS3BPUzR3bzFJUGttTTNvNEJpeWpRV25sX3BjSkV5Rm9tUEZvUzA2VGFnZXBLNk1qWUdiaFkwZ1FnaHhldnlEd3dVdENNS2lOa0YxZF95Z2Z0OXAxeEplblJ0aEVpalVFMnBseHBEdC1Jd0VuRDc5emV1RC1WZUN3ZXluYm5TTjVWNDh5cHBuX1BWelcwRHV6RzJXTWNPWkZmSDZKSkdvQTh0SjBVMmhBY2NieHRQM2NyUVlidVRreTVtU3hWX1NKSzJDd3dlek03QQ?oc=5",
+   "contexto": "Ingenieros peruanos desarrollan una plataforma de inteligencia artificial para anticipar brotes de dengue y detectar zonas de riesgo antes de que aumenten los contagios. La información disponible señala que la herramienta busca ofrecer hasta cuatro semanas de anticipación, aunque no detalla cómo se validará, cuándo estará operativa ni qué instituciones la utilizarán.",
+   "cuerpo": "Ingenieros peruanos trabajan en una plataforma basada en inteligencia artificial que busca anticipar brotes de dengue e identificar las zonas donde podrían crecer los contagios. Según la información difundida, el sistema apunta a generar alertas con hasta cuatro semanas de anticipación, un margen que permitiría actuar antes de que aumenten los casos. No se han proporcionado detalles técnicos adicionales sobre su funcionamiento.\n\nEl dengue representa un desafío para la salud pública, y anticipar dónde podrían intensificarse los contagios puede ayudar a orientar acciones preventivas. La propuesta se suma al uso de herramientas de análisis de datos para detectar patrones y apoyar la toma de decisiones. Sin embargo, la información disponible no especifica qué datos alimentarán el modelo ni si la plataforma ya fue probada en situaciones reales.\n\nEl proyecto es impulsado por ingenieros peruanos, pero el resumen de la noticia no identifica a sus integrantes, instituciones responsables ni entidades sanitarias asociadas. Tampoco incluye declaraciones directas de sus desarrolladores o de autoridades. Por ello, no es posible atribuirles afirmaciones sobre la precisión del sistema, su alcance territorial o las medidas que se activarían a partir de sus alertas.\n\nPara el Perú, una herramienta que señale con anticipación las áreas de riesgo podría contribuir a enfocar la vigilancia y los recursos sanitarios en los lugares donde se prevé un aumento de casos. Esa utilidad dependería de que las proyecciones sean confiables y puedan integrarse a las respuestas de las autoridades. La noticia también presenta la posibilidad de ubicar zonas vulnerables antes de que los contagios se incrementen, pero no precisa si el sistema cubrirá todo el país.\n\nPor ahora, se conoce el objetivo general de la plataforma y el plazo de anticipación señalado: hasta cuatro semanas. Queda por confirmar cómo se calcula ese pronóstico, qué nivel de precisión alcanza, en qué territorios se aplicará y si cuenta con validación de las autoridades de salud. Tampoco se ha informado una fecha de lanzamiento, un cronograma de implementación ni resultados de pruebas.",
+   "analisis": "Anticipar un brote puede dar tiempo para reforzar la vigilancia, preparar la respuesta sanitaria y dirigir esfuerzos hacia las zonas donde se espera un aumento de contagios. En un país expuesto al dengue, contar con información oportuna podría resultar útil para evitar que las autoridades reaccionen únicamente cuando los casos ya estén creciendo. No obstante, el impacto de esta plataforma dependerá de la calidad de sus predicciones, de su validación y de que las alertas se traduzcan en acciones concretas.",
+   "que_sigue": "El siguiente paso será conocer detalles que no aparecen en la información disponible: qué datos utiliza la plataforma, cómo se comprobarán sus pronósticos y qué instituciones participarán en su aplicación. También está por confirmarse si ya comenzó una fase de prueba, qué regiones podrían ser incluidas y cuándo estaría disponible para las autoridades. Sin esos datos, no es posible establecer el alcance ni el calendario del proyecto.",
+   "etiquetas": [
+    "dengue",
+    "inteligencia artificial",
+    "perú",
+    "salud pública",
+    "prevención",
+    "tecnología"
+   ],
+   "genero": "Salud",
+   "ambito": "Perú",
+   "published": "Wed, 02 Dec 2026 20:04:50 GMT"
+  },
+  {
+   "title": "Eclipse solar de 2027 será parcial en Perú",
+   "source": "La República",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMjVpM2NoY2FQQUxSNDQxTDZHOEk4TnJER2lBaDdwU2hIV21RRDFaTVVNdTNCZXR4VUJyRGprN2dlcTM1NS12blJmTWFoLXpsWVEwRXBUZmdpc0dfdXJNREZOMXpZREctbGVMY0RvVTBtM21iRUtNSWxEWXB1S0xsbWZFVG9rSHNpM3VtRmdieWZ6Q2M2UkxmQTUxNW1McF83bG9PTFpkSkYtZkdSREVybUN0VGhmLWxIZ216RDNnVzVIQU1NTEJyNV92LWxSWFhGVDNRaXdiTGJZUkVjdmcyWkU4NjVONS1t?oc=5",
+   "contexto": "El primer eclipse solar de 2027 producirá un “anillo de fuego” en Sudamérica, pero en Perú el fenómeno será visible solo de manera parcial, según el resumen de La República. La información disponible no precisa la fecha exacta, las zonas del país desde las que se observará ni el porcentaje del Sol que quedará cubierto.",
+   "cuerpo": "El primer eclipse solar de 2027 ofrecerá en Sudamérica la posibilidad de observar un “anillo de fuego”. En Perú, sin embargo, el evento se verá de forma parcial, de acuerdo con la información difundida por La República. El resumen disponible no detalla cuándo ocurrirá ni qué localidades peruanas tendrán mejores condiciones para observarlo.\n\nUn eclipse solar sucede cuando la Luna se interpone entre la Tierra y el Sol desde la perspectiva de quienes observan el cielo. En un eclipse anular, la Luna no cubre por completo el disco solar y queda visible un borde luminoso, descrito comúnmente como un anillo. El material proporcionado indica que ese efecto se formará en Sudamérica, sin especificar la trayectoria completa del fenómeno.\n\nLa información atribuye el reporte a La República, pero no incluye declaraciones de astrónomos, instituciones científicas ni autoridades. Tampoco presenta recomendaciones de observación, datos técnicos sobre el eclipse o explicaciones sobre las diferencias de visibilidad entre países. Por ello, no es posible atribuir opiniones o precisiones a especialistas a partir del texto fuente disponible.\n\nPara el Perú, el dato central es que no se verá el anillo completo, sino una parte del eclipse. La visibilidad parcial puede variar según la ubicación, pero el resumen no identifica regiones, ciudades ni horarios. La noticia sitúa al país dentro del área sudamericana desde donde se podrá apreciar el evento, aunque con una experiencia distinta a la de los lugares donde se forme el anillo.\n\nPor ahora, queda confirmado únicamente que el fenómeno corresponde al primer eclipse solar de 2027 y que en Perú será parcial, mientras que en Sudamérica se producirá el efecto de “anillo de fuego”. La fecha, duración, magnitud de la cobertura solar, mapa de visibilidad y condiciones recomendadas de observación están por confirmarse con información adicional.",
+   "analisis": "El anuncio permite distinguir entre la visibilidad del eclipse en Perú y el efecto anular que se espera en otras zonas de Sudamérica. Esa diferencia es relevante para quienes quieran observar el fenómeno, pues no todos los lugares tendrán la misma apariencia del Sol durante el evento. Sin datos de horarios, cobertura o ubicación, la información funciona como una alerta inicial, pero todavía no basta para planificar la observación ni para saber qué regiones peruanas tendrán mejores condiciones.",
+   "que_sigue": "A medida que se acerque 2027, será necesario conocer la fecha y los horarios locales, además de un mapa que indique la visibilidad por zonas y cuánto del Sol quedará cubierto en Perú. También falta confirmar cuánto durará el fenómeno y si se difundirán recomendaciones para observarlo de forma segura. Esos detalles no aparecen en la información disponible y deberán verificarse en futuras comunicaciones.",
+   "etiquetas": [
+    "eclipse solar",
+    "perú",
+    "sudamérica",
+    "astronomía",
+    "2027",
+    "anillo de fuego",
+    "observación del cielo"
+   ],
+   "genero": "Sociedad",
+   "ambito": "Perú",
+   "published": "Wed, 02 Dec 2026 18:45:00 GMT"
+  },
+  {
+   "title": "El dólar en Perú: tipo de cambio del 2 de diciembre",
+   "source": "La República",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeWxhUnJxN0dxS2pBRDVWS0h5TXlEWVJhUWZlVHM4VExPbkJ6N2p6MzVzMm8yNlo0a0dPd1VtalZfNUNFSThLUG1BLS1aeWZPYmIwcWVZeGs0VGZkQzY0VWs1TGdYUmdwdWlmS2wwTmJUSkh2bTAtUnJJT1lmZjFYWnBOT2VHTzU2cW9sUTFqTUlQc0F4bkNwdnRJZG1MZUpOUjNBRUZoazNnTUFXTlB3UzFpZlJNNE05RFRIYnI4bmoybGs1TUdWRDI5UXpLSWN6dG9pbHpabjdWWTVZQ1RxTWRSRTZuN19sempPeGtUNC0zR3VwNXZzUmRzaWlUa3NSaVHSAYcCQVVfeXFMTkZNQ0VZRGdLOG9QWmlIUFFJRXE0WVRETS1Xc3lDTjk1cl9FR3laOG1UbU5QUmpDQlRZWFF2cGdFVXVrYktQWkpmME9ldWxJNVVQM3RISWN5WVdZSE1iaDlsLXRvcFBnaUZaT0t1SDJLSHVQU1dwamhVSlAtVjVfcjlWUFBoTlIwS3lzRWFPbmJDQlN0WHBWVXRGWWVBbzlCQUUzVS0yMS1waVVBS01EM0ozOE9meENWM2RkLWFGQVFFUEswQkhERmJJX2g3cWxxSDliZFltdTJGckpBYy03NnRhMEV3ZFQzeUZqOTdiVEpheXU2Rk5JWHUxaExyZU84Y2g4UU9HbjA?oc=5",
+   "contexto": "El miércoles 2 de diciembre de 2026, el tipo de cambio en Perú mostró señales mixtas según los titulares disponibles: algunos reportaron que el dólar alcanzó los S/ 3,475 y sumó dos jornadas de ganancias, mientras otros señalaron una baja al cierre. La información proporcionada no detalla cotizaciones bancarias ni el valor final confirmado.",
+   "cuerpo": "Los reportes sobre el dólar en Perú para el miércoles 2 de diciembre de 2026 ofrecen una lectura dispar. Un titular de Agencia Andina indicó que la moneda estadounidense alcanzó los S/ 3,475 y acumuló dos jornadas consecutivas de ganancias. En cambio, Infobae informó que el tipo de cambio bajó ese día y tituló que el dólar cerró a la baja.\n\nLa diferencia entre esos titulares puede responder a distintos momentos de la jornada o a referencias de mercado diferentes, pero el material disponible no permite determinarlo. La noticia de La República se presenta como una revisión del tipo de cambio en bancos y casas de cambio; sin embargo, no se incluyó el texto de esa publicación ni cifras específicas de esas entidades.\n\nEntre los medios citados en el resumen figuran La República, El Comercio Perú, RPP Noticias, Agencia Andina e Infobae. Sus titulares abordan el precio del dólar y el comportamiento de la cotización durante el miércoles. El contenido proporcionado no incluye declaraciones de analistas, representantes del sector financiero ni autoridades, por lo que no es posible atribuirles explicaciones sobre los movimientos.\n\nEl tipo de cambio interesa a hogares y empresas peruanas que realizan pagos, compras o ventas en dólares, así como a quienes siguen la evolución de la moneda para tomar decisiones financieras. No obstante, la información recibida no cuantifica efectos sobre precios, importaciones, ahorros o actividad económica, ni permite establecer qué referencia cambiaria utilizaron los distintos reportes.\n\nPor ahora, el dato concreto de S/ 3,475 aparece en el titular de Agencia Andina, mientras que otro encabezado describe una caída al cierre. Está por confirmarse la cotización final exacta, el momento al que corresponde cada cifra y los valores ofrecidos por bancos y casas de cambio. Tampoco se proporcionan antecedentes adicionales ni una explicación de las variaciones.",
+   "analisis": "La cotización del dólar puede ser relevante para personas y negocios que manejan ingresos, ahorros, pagos o compras en esa moneda. Sin embargo, los titulares disponibles no bastan para fijar un único balance de la jornada: uno menciona un avance hasta S/ 3,475 y otro una baja al cierre. Distinguir el horario y la referencia de cada dato ayuda a evitar comparaciones engañosas y a interpretar correctamente la evolución del tipo de cambio en Perú.",
+   "que_sigue": "Para precisar el resultado de la jornada será necesario consultar la publicación completa de La República y las cotizaciones detalladas de bancos y casas de cambio. También falta contrastar el valor de S/ 3,475 con el dato de cierre al que alude Infobae y confirmar si ambos corresponden a momentos o referencias distintas. La información suministrada no indica fechas posteriores ni anuncia medidas de autoridades o entidades financieras.",
+   "etiquetas": [
+    "dólar",
+    "tipo de cambio",
+    "perú",
+    "mercado cambiario",
+    "bancos",
+    "casas de cambio"
+   ],
+   "genero": "Economía",
+   "ambito": "Perú",
+   "published": "Wed, 02 Dec 2026 16:28:03 GMT"
+  }
+ ]
+}
