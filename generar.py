@@ -252,9 +252,6 @@ def cargar_ediciones():
             "stories": stories,
         })
     eds.sort(key=lambda e: e["dt"], reverse=True)
-    # solo ediciones recientes: el archivo viejo no debe inundar la portada
-    limite = datetime.now() - timedelta(days=DIAS_VENTANA)
-    eds = [e for e in eds if e["dt"] >= limite]
     return eds
 
 
@@ -1377,7 +1374,10 @@ def main():
             else:
                 vistos[k] = s["slug"]
 
-    open(os.path.join(SALIDA, "index.html"), "w", encoding="utf-8").write(generar_inicio(eds, resumenes))
+    # la portada muestra solo ediciones recientes; el archivo completo sigue publicado
+    limite = datetime.now() - timedelta(days=DIAS_VENTANA)
+    recientes = [e for e in eds if e["dt"] >= limite] or eds
+    open(os.path.join(SALIDA, "index.html"), "w", encoding="utf-8").write(generar_inicio(recientes, resumenes))
     escritas = set()
     for ed in eds:
         open(os.path.join(SALIDA, "edicion", ed["slug"] + ".html"), "w",
