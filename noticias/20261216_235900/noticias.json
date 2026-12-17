@@ -1,0 +1,108 @@
+{
+ "fecha": "2026-12-16T23:59:00",
+ "edicion": "Cuarta edición",
+ "edicion_num": 4,
+ "noticias": [
+  {
+   "title": "Trampa 3D contra dengue en Perú",
+   "source": "Agencia Andina",
+   "link": "https://andina.pe/agencia/noticia-crean-peru-una-trampa-3d-para-frenar-reproduccion-del-zancudo-del-dengue-1104071.aspx",
+   "contexto": "Perú desarrolla una trampa de impresión 3D que atrapa zancudos del dengue en sus etapas tempranas. Esta innovación complementa métodos existentes al concentrar huevos y larvas para su eliminación antes de que se conviertan en insectos adultos, buscando reducir progresivamente la población transmisora.",
+   "cuerpo": "La Universidad Nacional Agraria La Molina (UNALM) ha creado un dispositivo fabricado con impresión tridimensional diseñado específicamente para interceptar al zancudo Aedes aegypti. A diferencia de las fumigaciones que actúan sobre adultos, esta tecnología aprovecha el instinto reproductivo de las hembras para atraerlas y concentrar sus huevos en un espacio controlado. Posteriormente, larvas y pupas se eliminan junto con los huevos antes de su transformación final.\n\nEl origen de esta iniciativa surgió durante investigaciones sobre sistemas de riego agrícola donde se detectaron deficiencias que generaban acumulación de agua y criaderos naturales. Los científicos observaron cómo el insecto viaja cientos de metros buscando lugares seguros para depositar sus huevos. Al identificar este comportamiento, decidieron diseñar una solución basada en ofrecer un entorno apacible y seguro que imita las condiciones ideales para la puesta de huevos.\n\nEl ingeniero meteorólogo Guillermo Baigorria explica que el objetivo es añadir una herramienta complementaria a las estrategias actuales de control. El prototipo consiste en una caja verde, resultado de pruebas sobre preferencias de color, aunque se han encontrado larvas en otros tonos después de dos o tres semanas. Se propone un sistema de alertas por mensaje de texto para recordar a las comunidades la limpieza oportuna del dispositivo.\n\nEsta innovación busca interrumpir el ciclo reproductivo completo del zancudo mientras otras medidas combaten ejemplares adultos. Al evitar que nuevas generaciones repoblen zonas intervenidas, se reduce la presión sobre los métodos tradicionales. El éxito depende críticamente del mantenimiento regular, ya que un dispositivo sucio podría convertirse en un criadero secundario si no se limpia adecuadamente.\n\nLos resultados preliminares confirman que las hembras utilizan activamente estos dispositivos para depositar sus huevos en condiciones semicontroladas. Sin embargo, los investigadores enfatizan la necesidad de estudios adicionales para evaluar la eficacia a largo plazo y la aplicación a gran escala. Actualmente, los planos técnicos están disponibles públicamente sin patentes ni derechos de autor restringidos.",
+   "analisis": "Esta tecnología representa un avance significativo en la lucha contra el dengue al atacar el problema en sus orígenes. Al prevenir la eclosión y el desarrollo de nuevas generaciones, se reduce la dependencia exclusiva de fumigaciones que tienen limitaciones de cobertura y resistencia. Es una solución escalable que involucra a las comunidades locales en su mantenimiento.",
+   "que_sigue": "Los autores consideran necesario realizar investigaciones adicionales para validar la eficacia sostenida del dispositivo. Se planean estudios más amplios para determinar si esta tecnología puede aplicarse efectivamente en mayor escala en diferentes regiones peruanas. El objetivo final es demostrar su viabilidad económica y operativa para una implementación masiva.",
+   "etiquetas": [
+    "peru",
+    "dengue",
+    "tecnologia",
+    "impresion_3d",
+    "salud_publica",
+    "investigacion"
+   ],
+   "genero": "Salud",
+   "ambito": "Perú",
+   "published": "Thu, 17 Dec 2026 02:56:00 GMT"
+  },
+  {
+   "title": "Prevención del dengue en Lima Norte",
+   "source": "Agencia Andina",
+   "link": "https://andina.pe/agencia/galeria-ministerio-salud-intensifica-acciones-preventivas-contra-dengue-lima-norte-31212.aspx",
+   "contexto": "El Ministerio de Salud ejecuta una jornada de control larvario y sensibilización en el mercado Huamantanga. Las brigadas buscan eliminar criaderos del zancudo Aedes aegypti para prevenir el dengue en Lima Norte, enfocándose específicamente en establecimientos comerciales.",
+   "cuerpo": "La Dirección de Redes de Salud de Lima Norte llevó a cabo una jornada dedicada al control larvario y la sensibilización preventiva. Este evento se desarrolló en el mercado Huamantanga, ubicado dentro del distrito de Puente Piedra. Durante la actividad, los equipos de salud revisaron diversos puntos comerciales para detectar y erradicar posibles lugares donde se reproducen las larvas del mosquito responsable de transmitir la enfermedad.\n\nLa iniciativa forma parte de un esfuerzo intensificado por parte del sector salud regional. Se centra exclusivamente en la zona norte de la capital, reconociendo que esta área requiere atención especial. El objetivo principal es reducir el riesgo de brotes mediante la eliminación temprana de focos de reproducción antes de que puedan convertirse en amenazas mayores para la población local.\n\nLas brigadas operativas son las encargadas de ejecutar estas labores de inspección y limpieza. Su función consiste en identificar cualquier recipiente o acumulación de agua estancada que pueda servir como criadero. Además, realizan una campaña educativa para informar a los comerciantes y visitantes sobre la importancia de mantener sus espacios libres de estos puntos de reproducción.\n\nLa prevención del dengue representa un desafío constante en el país debido a la alta propagabilidad de la enfermedad. Las acciones locales son fundamentales para proteger la salud pública en todo el territorio nacional. Si se logran eliminar los criaderos de manera efectiva, se disminuye significativamente la probabilidad de que surjan casos de infección en las comunidades afectadas.\n\nActualmente no hay cifras específicas sobre cuántos criaderos fueron eliminados ni cuántas personas fueron sensibilizadas. Tampoco se dispone de datos confirmados sobre si esta medida ha evitado algún caso reciente de dengue en el lugar. Es necesario esperar a que se publiquen los informes oficiales para conocer el impacto real de la jornada realizada.\n\nLa relevancia de estas acciones radica en su capacidad para salvar vidas y evitar complicaciones graves por la enfermedad. El dengue puede derivar en formas severas si no se trata a tiempo, afectando especialmente a grupos vulnerables. La participación comunitaria y el control larvario son pilares esenciales en cualquier estrategia nacional contra este mosquito.\n\nSe espera que las brigadas continúen sus labores de manera constante y periódica en la zona. No se han definido fechas específicas para próximas jornadas, pero el compromiso del Ministerio de Salud es mantener la vigilancia activa. La continuidad de estos esfuerzos será clave para asegurar una temporada libre de brotes importantes.",
+   "analisis": "La prevención del dengue es crucial porque esta enfermedad puede causar fiebre alta y complicaciones graves. Eliminar los criaderos reduce drásticamente el riesgo de que el mosquito se reproduzca y transmita la infección a las personas.",
+   "que_sigue": "Se anticipa que las brigadas mantendrán su labor de vigilancia en la zona sin interrupciones. No hay fechas concretas anunciadas para nuevas jornadas, pero el Ministerio de Salud seguirá monitoreando la situación epidemiológica local para ajustar sus estrategias preventivas según sea necesario.",
+   "etiquetas": [
+    "dengue",
+    "lima norte",
+    "prevencion",
+    "salud publica",
+    "puente piedra",
+    "control larvario"
+   ],
+   "genero": "Salud",
+   "ambito": "Perú",
+   "published": "Wed, 16 Dec 2026 18:40:55 GMT"
+  },
+  {
+   "title": "Tula Rodríguez y su hija",
+   "source": "La República",
+   "link": "https://larepublica.pe/espectaculos/2026/12/16/tula-rodriguez-se-molesto-con-su-hija-valentina-carmona-tras-volver-a-peru-y-revela-el-motivo-no-puede-ser-663232",
+   "contexto": "Tula Rodríguez expresó molestia hacia su hija Valentina Carmona tras su regreso a Perú desde Estados Unidos. La joven llegó triste por dejar atrás sus amigos y cambiar de rutina, lo que generó un momento difícil entre madre e hija al reencontrarse en Lima.",
+   "cuerpo": "La exvedette Tula Rodríguez mostró evidente malestar con su hija Valentina Carmona inmediatamente después de que esta regresara a Perú. La situación se dio tras el viaje de la joven desde los Estados Unidos, donde estuvo radicada durante varios meses cursando estudios universitarios. Al llegar a Lima, la reacción de la madre fue inmediata y contundente, generando una conversación tensa sobre el estado emocional de la niña al entrar en contacto con su entorno familiar nuevamente.\n\nValentina Carmona no esperaba regresar para permanecer tanto tiempo en el país como ocurrió finalmente. Su plan original incluía solo pasar las fiestas navideñas con familiares cercanos antes de continuar sus actividades académicas. El cambio en los planes de viaje y la necesidad de adaptarse a una nueva rutina diaria resultaron ser un proceso complicado para ella, quien tuvo que abandonar completamente su vida construida en el extranjero.\n\nDurante una entrevista reciente, Valentina explicó que su madre se molestó porque llegó llorando por separarse de sus amigos. Tula Rodríguez intentó hacerla reaccionar recordándole que no debía llorar por personas que no son parte de su familia propia. La joven respondió con cariño indicando que aunque la madre la hizo sentir mejor, ella también le demostraba amor y entendimiento en ese momento emocional.\n\nEl regreso de Valentina a Perú marca un punto de inflexión en su vida familiar tras haber vivido meses en Nueva York. Su presencia en Lima permite reencontrarse con su abuelo y otros familiares que no estaban presentes durante su estadía en el extranjero. Este episodio refleja las dinámicas comunes entre jóvenes adultos que deben integrar sus carreras universitarias con la necesidad de mantener vínculos afectivos importantes con sus seres queridos.\n\nSe sabe que Valentina está cursando su etapa universitaria en Estados Unidos desde abril del año actual. Su retorno ocurrió en la quincena de diciembre para celebrar las festividades navideñas junto a su madre y abuelo. Aunque el motivo exacto de la extensión del viaje no se especificó completamente, se confirma que ella ya estaba radicada en Nueva York antes de decidir volver a Sudamérica.\n\nEste evento interesa porque muestra cómo los jóvenes adultos manejan sus transiciones vitales entre estudios y familia. La interacción entre Tula Rodríguez y su hija ofrece una perspectiva real sobre las dificultades emocionales del regreso a la patria después de vivir fuera. Estos momentos de tensión familiar son comunes cuando se cruzan expectativas personales con la realidad del reencuentro con el entorno original.",
+   "analisis": "La situación resalta la importancia de los vínculos familiares en etapas cruciales de la vida adulta. Muestra cómo las emociones y los cambios de rutina pueden afectar las relaciones entre padres e hijos jóvenes.",
+   "que_sigue": "Valentina Carmona continuará sus actividades académicas en Estados Unidos mientras mantiene contacto con su familia en Perú. No se han anunciado nuevas fechas específicas para futuros viajes o cambios definitivos en su residencia actual.",
+   "etiquetas": [
+    "familia",
+    "estudiantes",
+    "viajes",
+    "emociones",
+    "peru",
+    "eeuu"
+   ],
+   "genero": "Sociedad",
+   "ambito": "Perú",
+   "published": "Wed, 16 Dec 2026 18:00:07 GMT"
+  },
+  {
+   "title": "Jairo Vélez y Alianza Lima",
+   "source": "RPP Noticias",
+   "link": "https://rpp.pe/futbol/descentralizado/alianza-lima-jairo-velez-puso-por-delante-su-titulo-2026-que-el-alcanzado-en-universitario-en-la-temporada-pasada-noticia-1723043",
+   "contexto": "Jairo Vélez, volante clave de Alianza Lima, considera su reciente título de Liga1 Te Apuesto 2026 como el logro más especial de su carrera. El jugador ecuatoriano-pereño destacó la importancia del campeonato en comparación con sus títulos anteriores, especialmente ante Universitario, y expresó gratitud por la oportunidad de firmar con el club peruano.",
+   "cuerpo": "Los jugadores de Alianza Lima están finalizando las celebraciones tras ganar la Liga1 Te Apuesto 2026. Jairo Vélez formó parte del equipo que logró este trofeo durante esta temporada, consolidándose como una pieza fundamental en el plantel. Mientras algunos compañeros se dirigen a sus vacaciones o viajan por el país, Vélez ha dedicado tiempo a reflexionar sobre la experiencia vivida en este campeonato reciente.\n\nEl contexto deportivo peruano sigue siendo intenso con múltiples competiciones anuales. Vélez ya había conquistado un título anterior con Universitario en la temporada 2025. Ahora, al sumar otro campeonato con el club de La Victoria, el jugador ecuatoriano-pereño busca valorar la diferencia entre ambos logros y entender por qué este último se siente tan único para él en su trayectoria profesional.\n\nEn una entrevista reciente, Vélez habló sobre su fichaje y la importancia del título actual. Agradeció a Dios por haberle colocado en el momento adecuado para unir su carrera con Alianza Lima. Reconoció que el equipo jugó con intensidad y variedad táctica durante la campaña, lo que añadió un valor especial al campeonato ganado frente a sus rivales.\n\nLa relevancia de este evento radica en la trayectoria internacional de Vélez y su conexión con el fútbol peruano. Su decisión de priorizar este título sobre los anteriores muestra la importancia del club local para él. Además, su contrato vigente hasta 2028 indica un compromiso a largo plazo que podría influir en la estabilidad y continuidad del equipo en futuras temporadas.\n\nSe sabe que Vélez tiene dos años más de contrato con Alianza Lima según el club oficial. Sin embargo, él mismo menciona que intenta no pensar en fechas lejanas para enfocarse en disfrutar el presente. Aún falta confirmar si habrá nuevas declaraciones oficiales sobre su participación en competiciones internacionales o si hay cambios tácticos específicos para la próxima campaña.\n\nque_sigue",
+   "analisis": "La relevancia de estas declaraciones radica en el perfil internacional de Jairo Vélez y su vínculo con el fútbol peruano. Su priorización del título actual refleja la importancia que tiene el club de La Victoria para él. Además, su contrato extendido hasta 2028 sugiere un compromiso a largo plazo que podría influir en la estabilidad del equipo.",
+   "que_sigue": "Se espera que Vélez mantenga su enfoque en disfrutar el presente sin preocuparse por fechas lejanas. Aún no se ha confirmado oficialmente si habrá cambios tácticos específicos o nuevas declaraciones sobre competiciones internacionales para la próxima temporada.",
+   "etiquetas": [
+    "alianza lima",
+    "jairo vele",
+    "liga1 te apuesto",
+    "futbol peruano",
+    "campeonatos",
+    "volante ofensivo"
+   ],
+   "genero": "Sociedad",
+   "ambito": "Perú",
+   "published": "Wed, 16 Dec 2026 16:37:59 GMT"
+  },
+  {
+   "title": "RPP y Selección Peruana 2030",
+   "source": "RPP Noticias",
+   "link": "https://rpp.pe/futbol/seleccion-peruana/rpp-transmitira-por-radio-los-partidos-de-la-seleccion-peruana-rumbo-al-mundial-2030-tras-firmar-una-alianza-con-la-fpf-noticia-1723031",
+   "contexto": "RPP y la Federación Peruana de Fútbol firman un acuerdo estratégico para transmitir gratuitamente los partidos de las eliminatorias rumbo al Mundial 2030. La iniciativa, oficializada el pasado 16 de diciembre, garantiza que los hinchas puedan seguir a la Selección Peruana desde cualquier rincón del país sin pagar por el acceso radial.",
+   "cuerpo": "La radio más importante del Perú ha establecido un vínculo directo con la máxima entidad deportiva nacional para cubrir los encuentros locales de la Bicolor. Esta iniciativa busca garantizar que todos los peruanos, independientemente de su ubicación geográfica, puedan escuchar en vivo cada jornada clasificatoria. El objetivo principal es acompañar al equipo durante este nuevo proceso selectivo hasta lograr el boleto para competir en el mundialista del año 2030.\n\nEl acuerdo se suscribió recientemente tras un análisis conjunto sobre la necesidad de fortalecer la cobertura mediática nacional. Se trata de una colaboración que une a dos instituciones clave del deporte peruano con décadas de trayectoria. Ambos actores coinciden en que la radio sigue siendo un canal fundamental para conectar emocionalmente al público con su equipo favorito, asegurando que nadie quede fuera de la experiencia de seguir los partidos.\n\nHugo Delgado Nachtigall, presidente del directorio del Grupo RPP, enfatizó el valor histórico de esta asociación. Explicó que sus hinchas han estado presentes desde el Mundial de España en 1982 y se comprometen a transmitir todos los encuentros gratuitamente para mantener esa pasión colectiva. Por su parte, Agustín Lozano, presidente de la FPF, resaltó la transparencia y seriedad del aliado, asegurando que esta unión garantiza llegar al aficionado más remoto con seguridad.\n\nEsta alianza representa un hito importante para el ecosistema deportivo peruano al democratizar el acceso a la información en tiempo real. Al contar con una red de radio que llega a todas las regiones y plataformas digitales, se fortalece la narrativa nacional alrededor del proyecto mundialista. La credibilidad de la emisora agrega valor a la imagen institucional de la federación, creando un entorno favorable para la gestión del equipo.\n\nSe conoce que la cobertura incluirá los partidos de local durante el ciclo clasificatorio hacia 2030, pero los detalles técnicos sobre horarios específicos o plataformas digitales adicionales están por confirmar. La duración exacta del contrato tampoco ha sido detallada públicamente en este momento. Se espera que se divulguen más especificaciones operativas a medida que se acerquen las fechas de los primeros encuentros.",
+   "analisis": "Este pacto es crucial porque elimina barreras económicas para seguir al equipo, asegurando un seguimiento masivo y unificado en todo el territorio nacional. La radio permite una inmediatez única frente a otras opciones de transmisión, creando una experiencia compartida que fortalece la identidad nacional y la esperanza colectiva de lograr la clasificación al mundial.",
+   "que_sigue": "Se anticipa que los partidos se seguirán desde el inicio del ciclo clasificatorio hasta la fase final. La federación y la emisora mantendrán comunicación constante para actualizar cualquier cambio en el calendario o formato de transmisión, manteniendo a los hinchas informados sobre cada jornada.",
+   "etiquetas": [
+    "radio",
+    "futbol",
+    "peru",
+    "mundial2030",
+    "fpf",
+    "clasificacion",
+    "alianza"
+   ],
+   "genero": "Política",
+   "ambito": "Perú",
+   "published": "Wed, 16 Dec 2026 15:26:43 GMT"
+  }
+ ]
+}
